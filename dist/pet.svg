@@ -78,5 +78,5 @@
 <text x="76" y="48" font-family="monospace" font-size="12" fill="#8b949e">scroll down: chess, snake, git log</text>
 <polygon points="230,66 246,66 238,78" fill="#4af626"><animateTransform attributeName="transform" type="translate" values="0 0;0 6;0 0" dur="0.8s" repeatCount="indefinite"/></polygon>
 </g>
-<text x="16" y="180" font-family="monospace" font-size="12" fill="#8b949e">state: grumpy - grumpy - bowl empty for 18d · 903 contributions this year · regenerated every 6h · github-pet by prsdx</text>
+<text x="16" y="180" font-family="monospace" font-size="12" fill="#8b949e">state: grumpy - grumpy - bowl empty for 19d · 903 contributions this year · regenerated every 6h · github-pet by prsdx</text>
 </svg>
